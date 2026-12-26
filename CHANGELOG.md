@@ -5,14 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] - 2026-12-26
 
 ### Added
+- README documentation for U-shaped assembly line balancing to minimize the station number, including references [4]–[6] and the team GitHub repositories link.
 - `Format_Standard/` tooling and audit artifacts for the instance-format unification:
   - `统一格式规范.md` — the agreed normalization spec (lowercased tags, `number of mated-stations` consolidation, single `<end>` terminator; precedence relations and task-time columns unchanged).
   - `normalize_instances.py` — the reusable normalizer (skips RALSP, writes to `normalized_output/`, never overwrites sources).
   - `update_project_docs.py` — bumps VERSION/CHANGELOG/README across the 12 ALBP repos.
   - `normalized_sample/` — 8 representative before/after examples for audit.
+
+### Changed
+- Reorganized the README into separate SALBP-1 and U-shaped ALBP sections and standardized citation formatting.
 
 ## [1.1.0] - 2026-10-21
 
