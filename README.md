@@ -28,8 +28,9 @@ The other instances for the assembly/disassembly line balancing problem in paper
 
 ## Document Index
 
+- [Descriptions of instance set (DOCX)](Descriptions%20of%20instance%20set.docx) — original instance-set description
 - [CHANGELOG.md](CHANGELOG.md) — version history and changelog
 - [VERSION](VERSION) — current version
 - [LICENSE](LICENSE) — license
 
-**Maintainer:** IISO Team ｜ **Version:** 1.2.0 ｜ **Last Updated:** 2026-12-26
+**Maintainer:** IISO Team ｜ **Version:** 1.2.1 ｜ **Last Updated:** 2026-12-26
