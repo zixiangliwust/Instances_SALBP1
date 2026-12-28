@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-28
+
+### Added
+- `Instances_Tuning_irace/` — 95 parameterized SALBP-1 instances for irace parameter tuning, covering 20/30/50/75/100 tasks, order strengths 0.2/0.5/0.8, and optional bimodal task times, chains and bottleneck tasks. `manifest_cpp.csv` records each file's generation parameters, seed, replicate and the `train` (56) / `test` (39) split.
+
 ## [1.2.1] - 2026-12-26
 
 ### Added
