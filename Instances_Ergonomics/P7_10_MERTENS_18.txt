@@ -1,0 +1,72 @@
+<number of tasks>
+7
+<cycle time>
+10
+<task times>
+1 1
+2 5
+3 4
+4 3
+5 5
+6 6
+7 5
+<precedence relations>
+1,2
+1,4
+2,3
+2,5
+4,7
+5,6
+<average force>
+0.2
+0.05
+0.2
+0.05
+0.2
+0.1
+0.5
+<frequency tasks>
+2
+5
+8
+3
+15
+6
+10
+<number severe postures>
+3
+<severe postures>
+0 0 0
+0 0 0.67642537355423
+0.669266700744629 0 0.656974977254868
+0 0 0
+0 0.519243437051773 0
+0.51040461063385 0 0
+0.71472983956337 0 0.565850001573563
+<number mild postures>
+3
+<mild postures>
+0 0 0
+0.724046939611435 0 0
+0 0 0
+0 0 0
+0 0 0
+0 0 0.758043402433395
+0 0.719609922170639 0
+<additional factor>
+0
+0
+0
+0
+0
+0
+0
+<repetitive actions>
+0 0
+0 0
+0 0
+0 0
+0 0
+0 0
+0 0
+<end>
